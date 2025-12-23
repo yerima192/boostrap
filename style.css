@@ -1,0 +1,13 @@
+.bg-thead th {
+    background-color: #6021F0 !important;
+}
+.gray {
+    background-color: #EAECF7 !important;
+}
+tr td{
+    padding: 8px;
+}
+button{
+    background-color: #6021F0;
+    padding: 8px;
+}
